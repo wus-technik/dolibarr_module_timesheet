@@ -346,7 +346,7 @@ if (getConf('MAIN_DISABLE_FULL_SCANLIST') != false) {
         //add
         print '<tr><td>';
         print '<input type="hidden" id="csrf-token" name="token" value="'.$token.'">';
-        print $form->select_date(time(), 'Datetimeevent');
+        print $form->selectDate(time(), 'Datetimeevent');
         print '<input type = "text" maxlength = "5" onkeypress = "return regexEvent(this,event,\'timeChar\')"'
             .' name = "DatetimeeventHour" value = "'.date('H:m').'"/>';
         print '</td><td>';

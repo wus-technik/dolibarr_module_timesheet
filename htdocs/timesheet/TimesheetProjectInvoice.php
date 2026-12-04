@@ -515,11 +515,11 @@ $langs->load('timesheet@timesheet');
             $Form .= '<tr class = "oddeven"><th align = "left" width = "80%">'
                 .$langs->trans('DateStart').'</th>';
             $Form .= '<th align = "left" width = "80%">'
-                .$form->select_date($dateStart, 'startDate', 0, 0, 0, "", 1, 1, 1)."</th></tr>";
+                .$form->selectDate($dateStart, 'startDate', 0, 0, 0, "", 1, 1)."</th></tr>";
             $Form .= '<tr class = "oddeven"><th align = "left" width = "80%">'
                 .$langs->trans('DateEnd').'</th>';
             $Form .= '<th align = "left" width = "80%">'
-                .$form->select_date($dateEnd, 'dateEnd', 0, 0, 0, "", 1, 1, 1)."</th></tr>";
+                .$form->selectDate($dateEnd, 'dateEnd', 0, 0, 0, "", 1, 1)."</th></tr>";
             $Form .= '<tr class = "oddeven"><th align = "left" width = "80%">'
                 .$langs->trans('invoicingMethod').'</th><th align = "left"><input type = "radio" '
                 .'name = "invoicingMethod" value = "task" ';

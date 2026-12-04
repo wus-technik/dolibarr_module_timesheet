@@ -1083,7 +1083,7 @@ public function getHTMLNavigation($optioncss, $token, $ajax = false)
     $token = getToken();
     $Nav .= '<input type = "hidden" id="csrf-token" name = "token" value = "'.$token.'"/>';
 
-    $Nav .= $langs->trans("GoTo").': '.$form->select_date(-1, 'toDate', 0, 0, 0, "", 1, 1, 1)."\n\t\t\t";;
+    $Nav .= $langs->trans("GoTo").': '.$form->selectDate(-1, 'toDate', 0, 0, 0, "", 1, 1)."\n\t\t\t";;
     $Nav .= '<input type = "submit" value = "Go" /></form>'."\n\t\t</th>\n\t\t<th>\n\t\t\t";
     $Nav .= '<a href="?startDate='.getStartDate($this->date_start, 1).$tail;
     if ($optioncss != '') $Nav .= '&amp;optioncss='.$optioncss;
