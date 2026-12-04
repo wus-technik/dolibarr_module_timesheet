@@ -256,9 +256,9 @@ if($hidetab == 1){
 }
 //}
 // select start date
-$form_output .= '<td>'.$form->select_date($dateStart, 'startDate', 0, 0, 0, "", 1, 1, 1)."</td>";
+$form_output .= '<td>'.$form->selectDate($dateStart, 'startDate', 0, 0, 0, "", 1, 1)."</td>";
 // select end date
-$form_output .= '<td>'.$form->select_date($dateEnd, 'dateEnd', 0, 0, 0, "", 1, 1, 1)."</td>";
+$form_output .= '<td>'.$form->selectDate($dateEnd, 'dateEnd', 0, 0, 0, "", 1, 1)."</td>";
 //$form_output .= '<td> '.$htmlother->select_month($month, 'month').' - '.$htmlother->selectyear($year, 'year', 0, 10, 3)
 // Select mode
 $form_output .= '<td><input type = "radio" name = "mode" value = "UTD" '.($mode == 'UTD'?'checked':'');
